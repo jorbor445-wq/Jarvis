@@ -1,0 +1,17 @@
+JARVIS - ETAPA 1 (interfaz + voz + cerebro)
+
+1) Crea una cuenta gratis en github.com y un repositorio nuevo (botón "New"), por ejemplo "jarvis".
+2) En el repositorio: "uploading an existing file". Arrastra TODO el contenido de esta carpeta
+   (no el zip), incluida la carpeta oculta ".github". Pulsa "Commit changes".
+   - Si ".github" no aparece en el repositorio: "Add file > Create new file", escribe como nombre
+     .github/workflows/build.yml y pega dentro el contenido de copia-de-build.yml.
+3) Pestaña "Actions" > "Compilar APK". Espera al check verde (5-10 min).
+   Si no arranca solo: "Run workflow".
+4) Entra en esa ejecución, abajo en "Artifacts" descarga "jarvis-apk", descomprime y pasa
+   app-debug.apk al móvil. Instálalo (permite "instalar apps desconocidas" si lo pide).
+5) Clave del cerebro: console.mistral.ai > crea cuenta, verifica el teléfono, activa el plan
+   "Experiment" (gratis) y crea una API key. Pégala cuando la app la pida
+   (para cambiarla luego, mantén pulsado el texto pequeño de abajo).
+6) Di "Jarvis, ..." con la app abierta. Tras cada respuesta puedes seguir hablando 15 s sin repetir "Jarvis".
+
+Si la compilación falla (check rojo): abre la ejecución, copia el error y pásaselo a Claude.
